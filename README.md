@@ -1,4 +1,4 @@
-README.md‎
+README.md
 
 ### Olá seja feliz e me conheça
 # Olá! Sou Adilson José Martins Damasceno Santos 👋
@@ -9,22 +9,8 @@ Oi me chamo Adilson José martins Damasceno Santos
 
 Sou estudante de engenharia de software engressando em uma transição de carreira de cabelereiro para eng soft.
 Sou aluno pela Unopar/Anhanguera EAD.
-Sou estudante de **Engenharia de Software**, atualmente realizando uma **transição de carreira** de cabeleireiro para a área de tecnologia. Sou aluno da **Unopar/Anhanguera EAD**.
+Sou estudante de **Engenharia de Software**, atualmente realizando uma **transição de carreira** de cabeleireiro para a área de tecnologia. Sou aluno da **Unopar/Anhanguera EAD**.<br>
 
-### Minhas tecnologias
- <img width="48" height="48" alt="icons8-python-48" src="https://github.com/user-attachments/assets/9c7c8d9b-e8f3-4fbb-a9ad-a8bd72e8cd82" /> noções de Python <br>
----
-
-. noções de C/C++  <br>
-. noções de HTNL   <br>
-. noções de CSS    <br>
- 
- | cusos | certificados |
- | ----- | ------------ |
- | Python|[certificado](https://hermes.dio.me/certificates/N4XTKPRX.pdf)
- | C/C++ |[certificado](https://hermes.dio.me/certificates/O3KV51A8.pdf)
- | HTML  |[ertificado](https://hermes.dio.me/certificates/N6Z8CEH3.pdf)
- | CSS   |[certificado](https://hermes.dio.me/certificates/OEA6VQUY.pdf)
 ### 🚀 Minhas Tecnologias
 <div style="display: inline_block"><br>
   <img align="center" alt="Adilson-Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
@@ -33,10 +19,10 @@ Sou estudante de **Engenharia de Software**, atualmente realizando uma **transi�
   <img align="center" alt="Adilson-CSS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
 </div>
 <br>
-* 🐍 **Python:** Noções básicas
-* 💻 **C/C++:** Noções básicas
-* 🌐 **HTML:** Noções básicas
-* 🎨 **CSS:** Noções básicas
+* 🐍 **Python:** Noções básicas<br>
+* 💻 **C/C++:** Noções básicas<br>
+* 🌐 **HTML:** Noções básicas<br>
+* 🎨 **CSS:** Noções básicas<br>
 ---
 
  |[adilsonprograma github stats](https://github.com/adilsonprograma)
@@ -60,17 +46,4 @@ Sou estudante de **Engenharia de Software**, atualmente realizando uma **transi�
 
 @@ -30,3 +53,4 @@ Sou aluno pela Unopar/Anhanguera EAD.
 
-<!--
-**adilsonprograma/adilsonprograma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
