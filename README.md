@@ -1,18 +1,12 @@
 README.md‎
-+ 42
-- 18
-Linhas alteradas: 42 adições e 18 exclusões.
 
-
-Número da linha do arquivo original	Número da linha diferente	Mudança de linha diferencial
-@@ -1,26 +1,49 @@
 ### Olá seja feliz e me conheça
 # Olá! Sou Adilson José Martins Damasceno Santos 👋
 
 ![gif do programador](C:\Users\adils\video)
 Oi me chamo Adilson José martins Damasceno Santos
 ![GIF do Programador](caminho/para/seu/gif/no/github.gif)
-> *Nota: Você precisa fazer upload do seu GIF para o GitHub e colar o link acima.*
+
 Sou estudante de engenharia de software engressando em uma transição de carreira de cabelereiro para eng soft.
 Sou aluno pela Unopar/Anhanguera EAD.
 Sou estudante de **Engenharia de Software**, atualmente realizando uma **transição de carreira** de cabeleireiro para a área de tecnologia. Sou aluno da **Unopar/Anhanguera EAD**.
